@@ -19,6 +19,7 @@ upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 while upload_speed_mbps <= 0:
     print("Invalid input! Upload speed must be greater than 0.")
     upload_speed_mbps = float(input("Enter upload speed again: "))
+upload_speed_MBps = upload_speed_mbps / 8
 
 # Calculating total storage
 total_mb = file_count * average_size_mb
@@ -42,6 +43,7 @@ print("Total Storage Required:", total_mb, "MB")
 print("Approximate Storage Required:", total_gb, "GB")
 print("-----------------------------------------------")
 print("Upload Speed:", upload_speed_mbps, "Mbps")
+print("Upload Speed:", upload_speed_MBps, "MBps")
 print("Estimated Transfer Time:", transfer_seconds, "seconds")
 print("Estimated Transfer Time:", transfer_minutes, "minutes")
 print("===============================================")
